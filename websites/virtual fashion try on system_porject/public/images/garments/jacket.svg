@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <defs>
+    <linearGradient id="denim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b86c0"/>
+      <stop offset="1" stop-color="#2e4f7d"/>
+    </linearGradient>
+  </defs>
+  <g stroke="#1f3557" stroke-width="2" stroke-linejoin="round">
+    <path d="M62 44 L34 58 Q26 62 25 72 L18 138 Q17 148 27 150 L44 152 Q52 152 53 143 L58 96 Z" fill="url(#denim)"/>
+    <path d="M138 44 L166 58 Q174 62 175 72 L182 138 Q183 148 173 150 L156 152 Q148 152 147 143 L142 96 Z" fill="url(#denim)"/>
+    <path d="M70 30 L90 24 L100 40 L110 24 L130 30 L144 52 L148 196 Q148 206 138 206 L62 206 Q52 206 52 196 L56 52 Z" fill="url(#denim)"/>
+    <path d="M90 24 L100 44 L82 52 L74 34 Z" fill="#3d6396"/>
+    <path d="M110 24 L100 44 L118 52 L126 34 Z" fill="#3d6396"/>
+    <rect x="97" y="40" width="6" height="164" fill="#2a4a75" stroke="none"/>
+    <path d="M64 128 L88 126 L86 152 L66 154 Z" fill="#3a5f8f"/>
+    <path d="M112 126 L136 128 L134 154 L114 152 Z" fill="#3a5f8f"/>
+  </g>
+  <g fill="#dbe7f7">
+    <circle cx="100" cy="70" r="2.6"/>
+    <circle cx="100" cy="92" r="2.6"/>
+    <circle cx="100" cy="114" r="2.6"/>
+    <circle cx="100" cy="136" r="2.6"/>
+    <circle cx="100" cy="158" r="2.6"/>
+    <circle cx="100" cy="180" r="2.6"/>
+  </g>
+</svg>

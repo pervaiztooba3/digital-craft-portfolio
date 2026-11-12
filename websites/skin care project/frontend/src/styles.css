@@ -1,0 +1,545 @@
+/* ==========================================================================
+   GLOWIFY DESIGN SYSTEM - LUXURY FEMININE SKINCARE AESTHETIC
+   ========================================================================== */
+
+:root {
+  /* Color Palette */
+  --primary-gradient: linear-gradient(135deg, #f8c8d4 0%, #e8a0b4 50%, #c97b9e 100%);
+  --primary-gradient-subtle: linear-gradient(135deg, rgba(248, 200, 212, 0.4) 0%, rgba(232, 160, 180, 0.3) 50%, rgba(201, 123, 158, 0.2) 100%);
+  --rose-gradient: linear-gradient(135deg, #c97b9e 0%, #8b2252 100%);
+  --gold-gradient: linear-gradient(135deg, #fae08c 0%, #d4af37 100%);
+  --dark-gradient: linear-gradient(135deg, #2b1021 0%, #1a1a2e 100%);
+  
+  --dark-rose: #8b2252;
+  --rose-pink: #c97b9e;
+  --rose-light: #f3d4e0;
+  --soft-blush: #f8c8d4;
+  --blush-tint: #fdf5f7;
+  --champagne-gold: #d4af37;
+  --gold-light: #fef7e0;
+  --warm-white: #fdfaf8;
+  --deep-charcoal: #1a1a2e;
+  --muted-text: #6c5a66;
+  --border-light: rgba(201, 123, 158, 0.18);
+  --border-glow: rgba(201, 123, 158, 0.4);
+
+  /* Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.85);
+  --glass-bg-subtle: rgba(255, 255, 255, 0.65);
+  --glass-bg-dark: rgba(26, 26, 46, 0.85);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.6);
+  --glass-blur: blur(16px);
+  --glass-blur-sm: blur(8px);
+
+  /* Shadows */
+  --shadow-sm: 0 4px 15px rgba(201, 123, 158, 0.08);
+  --shadow-md: 0 8px 30px rgba(201, 123, 158, 0.15);
+  --shadow-lg: 0 16px 45px rgba(139, 34, 82, 0.18);
+  --shadow-glow: 0 0 25px rgba(201, 123, 158, 0.35);
+  --shadow-gold-glow: 0 0 25px rgba(212, 175, 55, 0.3);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Transitions */
+  --transition-smooth: all 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --transition-bounce: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Base & Typography */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--warm-white);
+  color: var(--deep-charcoal);
+  min-height: 100vh;
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--deep-charcoal);
+}
+
+a {
+  color: var(--dark-rose);
+  text-decoration: none;
+  transition: var(--transition-smooth);
+}
+
+a:hover {
+  color: var(--rose-pink);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fdf2f5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #f8c8d4 0%, #c97b9e 100%);
+  border-radius: 999px;
+  border: 2px solid #fdf2f5;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--dark-rose);
+}
+
+/* Headings & Title Highlights */
+.section-heading {
+  font-family: var(--font-serif);
+  font-size: 2.75rem;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.heading-gradient {
+  background: var(--rose-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.sub-heading {
+  color: var(--muted-text);
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Luxury Glassmorphism Card */
+.card-glass {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--border-light);
+  border-radius: 20px;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-smooth);
+}
+
+.card-glass:hover {
+  border-color: var(--border-glow);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.card-glass-dark {
+  background: var(--glass-bg-dark);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--warm-white);
+  border-radius: 20px;
+}
+
+/* Buttons */
+.btn-primary-glow {
+  background: var(--rose-gradient);
+  color: #ffffff !important;
+  font-weight: 500;
+  padding: 0.8rem 1.8rem;
+  border: none;
+  border-radius: 50px;
+  letter-spacing: 0.02em;
+  box-shadow: 0 4px 18px rgba(201, 123, 158, 0.4);
+  transition: var(--transition-smooth);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.btn-primary-glow:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 25px rgba(139, 34, 82, 0.45);
+  color: #ffffff;
+}
+
+.btn-primary-glow:active {
+  transform: translateY(0) scale(0.99);
+}
+
+.btn-outline-rose {
+  background: transparent;
+  color: var(--dark-rose);
+  border: 1.5px solid var(--dark-rose);
+  font-weight: 500;
+  padding: 0.75rem 1.75rem;
+  border-radius: 50px;
+  letter-spacing: 0.02em;
+  transition: var(--transition-smooth);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.btn-outline-rose:hover {
+  background: var(--rose-gradient);
+  color: #ffffff !important;
+  border-color: transparent;
+  box-shadow: 0 4px 15px rgba(201, 123, 158, 0.3);
+  transform: translateY(-2px);
+}
+
+.btn-gold {
+  background: var(--gold-gradient);
+  color: #3d2b00 !important;
+  font-weight: 600;
+  padding: 0.8rem 1.8rem;
+  border-radius: 50px;
+  border: none;
+  box-shadow: var(--shadow-gold-glow);
+  transition: var(--transition-smooth);
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(212, 175, 55, 0.45);
+}
+
+/* Badges for Skin Types */
+.badge-skin-type {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.9rem;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.badge-skin-oily {
+  background: rgba(220, 53, 69, 0.12);
+  color: #c93b58;
+  border: 1px solid rgba(220, 53, 69, 0.25);
+}
+
+.badge-skin-dry {
+  background: rgba(13, 110, 253, 0.12);
+  color: #3b7ac9;
+  border: 1px solid rgba(13, 110, 253, 0.25);
+}
+
+.badge-skin-combination {
+  background: rgba(111, 66, 193, 0.12);
+  color: #8b4dc9;
+  border: 1px solid rgba(111, 66, 193, 0.25);
+}
+
+.badge-skin-sensitive {
+  background: rgba(253, 126, 20, 0.12);
+  color: #c96a1a;
+  border: 1px solid rgba(253, 126, 20, 0.25);
+}
+
+.badge-skin-normal {
+  background: rgba(25, 135, 84, 0.12);
+  color: #2b995e;
+  border: 1px solid rgba(25, 135, 84, 0.25);
+}
+
+.badge-category {
+  background: rgba(201, 123, 158, 0.15);
+  color: var(--dark-rose);
+  padding: 0.3rem 0.8rem;
+  border-radius: 30px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* Form Styles */
+.form-control-glow {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1.5px solid rgba(201, 123, 158, 0.25);
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  color: var(--deep-charcoal);
+  transition: var(--transition-smooth);
+}
+
+.form-control-glow:focus {
+  background: #ffffff;
+  border-color: var(--rose-pink);
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(201, 123, 158, 0.18);
+}
+
+/* Product Cards */
+.glow-product-card {
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid rgba(201, 123, 158, 0.15);
+  overflow: hidden;
+  transition: var(--transition-bounce);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.glow-product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 35px rgba(201, 123, 158, 0.22);
+  border-color: var(--rose-pink);
+}
+
+.glow-product-card .card-img-wrap {
+  position: relative;
+  overflow: hidden;
+  background: #fbf6f7;
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.glow-product-card .card-img-wrap img {
+  max-height: 100%;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.glow-product-card:hover .card-img-wrap img {
+  transform: scale(1.08);
+}
+
+.fav-btn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #8b2252;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  z-index: 2;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.fav-btn:hover {
+  transform: scale(1.15);
+  background: #ffffff;
+  color: #e63946;
+}
+
+.fav-btn.active {
+  color: #e63946;
+  background: #ffffff;
+}
+
+/* Step cards */
+.step-card {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  padding: 2.2rem 1.8rem;
+  text-align: center;
+  border: 1px solid rgba(201, 123, 158, 0.15);
+  position: relative;
+  transition: var(--transition-smooth);
+}
+
+.step-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--rose-pink);
+}
+
+.step-number {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 1.2rem;
+  border-radius: 50%;
+  background: var(--primary-gradient);
+  color: #ffffff;
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(201, 123, 158, 0.35);
+}
+
+/* Testimonial card */
+.testimonial-card {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 2.2rem;
+  border: 1px solid rgba(201, 123, 158, 0.16);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-smooth);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--rose-pink);
+}
+
+/* Checklist items */
+.checklist-item {
+  background: rgba(255, 255, 255, 0.95);
+  border: 1.5px solid rgba(201, 123, 158, 0.2);
+  border-radius: 16px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.checklist-item:hover {
+  border-color: var(--rose-pink);
+  transform: translateX(4px);
+  box-shadow: 0 4px 14px rgba(201, 123, 158, 0.12);
+}
+
+.checklist-item.completed {
+  background: #fcf4f7;
+  border-color: #c97b9e;
+}
+
+.checklist-item.completed .item-title {
+  text-decoration: line-through;
+  color: #9b8a95;
+}
+
+/* Animations */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0px); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 15px rgba(201, 123, 158, 0.3); }
+  50% { box-shadow: 0 0 35px rgba(201, 123, 158, 0.6); }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-float {
+  animation: float 5s ease-in-out infinite;
+}
+
+.animate-float-delay {
+  animation: float 6s ease-in-out infinite 2s;
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Loading Spinner */
+.spinner-glow {
+  width: 48px;
+  height: 48px;
+  border: 4px solid rgba(201, 123, 158, 0.2);
+  border-top-color: var(--dark-rose);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Stats Pill */
+.stat-box {
+  padding: 1.5rem;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 16px;
+  border: 1px solid rgba(201, 123, 158, 0.15);
+  backdrop-filter: blur(10px);
+}
+
+.stat-number {
+  font-family: var(--font-serif);
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--dark-rose);
+  line-height: 1;
+  margin-bottom: 0.35rem;
+}
+
+.stat-label {
+  color: var(--muted-text);
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+  .section-heading {
+    font-size: 2.2rem;
+  }
+  .btn-primary-glow, .btn-outline-rose {
+    padding: 0.7rem 1.4rem;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .section-heading {
+    font-size: 1.85rem;
+  }
+  .stat-number {
+    font-size: 1.9rem;
+  }
+}

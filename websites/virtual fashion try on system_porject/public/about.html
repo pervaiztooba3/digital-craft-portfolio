@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - FashionAI</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="header">
+        <nav class="nav-container glass-panel">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-shirt"></i> FASHION<span>AI</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="tryon.html">Try-On Dashboard</a></li>
+                <li><a href="history.html">My Try-Ons</a></li>
+            </ul>
+            <div class="nav-actions" id="nav-auth-actions">
+                <a href="login.html" class="btn btn-secondary">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <main class="about-section">
+        <div class="section-header">
+            <h2>Our <span>Mission & Vision</span></h2>
+            <p>Empowering digital shoppers worldwide with interactive dressing solutions.</p>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-content">
+                <h3 style="font-family: var(--font-heading); font-size: 28px; font-weight: 700;">Shaping the Future of E-Commerce</h3>
+                <p style="color: var(--text-muted);">FashionAI started with a single vision: to bridge the gap between physical retail fitting rooms and online convenience. By integrating visual canvas warping and cutting-edge image models, we allow shoppers to visualize clothes on their own bodies instantly.</p>
+                <p style="color: var(--text-muted);">This technology helps retail brands minimize size returns, decreases shipping carbon footprints, and allows buyers to match styles and outfits creatively. Our system operates directly in-browser for zero installation lag, secure user sessions, and fast processing speeds.</p>
+                <div style="margin-top: 10px;">
+                    <a href="tryon.html" class="btn btn-primary">Try It Yourself</a>
+                </div>
+            </div>
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=600&q=80" alt="E-commerce Fashion Store">
+            </div>
+        </div>
+
+        <!-- How It Works Technical flow -->
+        <div class="section-header" style="margin-top: 100px;">
+            <h2>The Technical <span>Architecture</span></h2>
+            <p>A reliable combination of modern frontend canvas tools, secure session controllers, and a SQLite database structure.</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card glass-panel">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-database"></i>
+                </div>
+                <h3>SQLite Persistence</h3>
+                <p>All user authentication records, products inventories, try-on history sessions, and contact request models are safely stored and indexed in relational schemas.</p>
+            </div>
+            <div class="feature-card glass-panel">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-server"></i>
+                </div>
+                <h3>Express API Server</h3>
+                <p>The Node.js backend handles router queries, checks authorization tokens, hashes password credentials using bcrypt, and acts as a gateway to digital fashion resources.</p>
+            </div>
+            <div class="feature-card glass-panel">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+                <h3>Interactive Warp Layer</h3>
+                <p>Our HTML5 Canvas editor provides interactive control options (scale, shift, lock, drag) to ensure perfect virtual overlays over any uploaded body template.</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <a href="#" class="logo">
+                    <i class="fa-solid fa-shirt"></i> FASHION<span>AI</span>
+                </a>
+                <p>The ultimate virtual fitting room powered by intelligent design, providing an immersive try-on experience from the comfort of your home.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="tryon.html">Try-On Room</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal & Security</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Security Standards</a></li>
+                    <li><a href="#">Database Support</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 FashionAI System. All Rights Reserved.</p>
+            <p>Powered by Node.js &amp; SQLite</p>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FashionAI - Virtual Fashion Try-On System</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome Icons for modern aesthetic -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="header">
+        <nav class="nav-container glass-panel">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-shirt"></i> FASHION<span>AI</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="tryon.html">Try-On Dashboard</a></li>
+                <li><a href="history.html">My Try-Ons</a></li>
+            </ul>
+            <div class="nav-actions" id="nav-auth-actions">
+                <a href="login.html" class="btn btn-secondary">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fa-solid fa-sparkles"></i> Virtual Try-On 2.0
+            </div>
+            <h1 class="hero-title">
+                Revolutionize Your Shopping With <span>AI Try-On</span>
+            </h1>
+            <p class="hero-desc">
+                Upload your photo and virtually try on premium clothes in real-time. Experience custom fits, save your style sessions, and shop with complete confidence.
+            </p>
+            <div class="hero-btns">
+                <a href="tryon.html" class="btn btn-primary">
+                    Start Try-On Now <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="about.html" class="btn btn-secondary">
+                    How it Works
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <h3>15K+</h3>
+                    <p>AI Try-Ons Run</p>
+                </div>
+                <div class="stat-item">
+                    <h3>98%</h3>
+                    <p>Accuracy Rating</p>
+                </div>
+                <div class="stat-item">
+                    <h3>100%</h3>
+                    <p>Secure & Private</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="hero-glow"></div>
+            <div class="hero-card">
+                <!-- Fallback premium style graphics or image -->
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&q=80" alt="Fashion Model">
+                <div class="hero-card-tag">
+                    <h4>Classic Apparel Collection</h4>
+                    <p><i class="fa-solid fa-bolt"></i> Interactive Canvas Warp</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="section-header">
+            <h2>Why Choose <span>FashionAI</span>?</h2>
+            <p>Our state-of-the-art virtual fitting room changes the way you view and buy outfits online.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card glass-panel">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-camera"></i>
+                </div>
+                <h3>Simple Photo Upload</h3>
+                <p>Just drag and drop a clear, full-body portrait or take a selfie to generate your personal digital avatar immediately.</p>
+            </div>
+            <div class="feature-card glass-panel">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-expand"></i>
+                </div>
+                <h3>Dynamic Drag & Warp</h3>
+                <p>Align, rotate, scale, and fit shirts or dresses onto your photo. Our canvas helper lets you adjust clothes to your body outline.</p>
+            </div>
+            <div class="feature-card glass-panel">
+                <div class="feature-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h3>Private and Secured</h3>
+                <p>Your uploaded photos are processed securely and never shared with third parties. Your account history is stored safely in our SQLite database.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <a href="#" class="logo">
+                    <i class="fa-solid fa-shirt"></i> FASHION<span>AI</span>
+                </a>
+                <p>The ultimate virtual fitting room powered by intelligent design, providing an immersive try-on experience from the comfort of your home.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="tryon.html">Try-On Room</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal & Security</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Security Standards</a></li>
+                    <li><a href="#">Database Support</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 FashionAI System. All Rights Reserved.</p>
+            <p>Powered by Node.js &amp; SQLite</p>
+        </div>
+    </footer>
+
+    <!-- Core UI & Session Checker JavaScript -->
+    <script src="js/auth.js"></script>
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>

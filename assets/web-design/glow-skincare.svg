@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Glow Skincare website mockup placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffaf2"/>
+      <stop offset="0.55" stop-color="#fdf1e7"/>
+      <stop offset="1" stop-color="#fbeef1"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe6d5"/>
+      <stop offset="1" stop-color="#ffd3dd"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="60" y="60" width="1080" height="680" rx="28" fill="#ffffff" opacity="0.93"/>
+  <rect x="60" y="60" width="1080" height="64" rx="28" fill="#fdf2e6"/>
+  <circle cx="104" cy="92" r="9" fill="#f3c78a"/>
+  <circle cx="134" cy="92" r="9" fill="#f7a8c4"/>
+  <circle cx="164" cy="92" r="9" fill="#e9c8ff"/>
+  <rect x="200" y="80" width="520" height="24" rx="12" fill="#ffffff"/>
+  <circle cx="880" cy="330" r="180" fill="url(#glow)"/>
+  <circle cx="880" cy="330" r="110" fill="#ffffff" opacity="0.75"/>
+  <rect x="120" y="210" width="480" height="36" rx="18" fill="#e6b98a"/>
+  <rect x="120" y="268" width="380" height="36" rx="18" fill="#f0d3ae"/>
+  <rect x="120" y="344" width="340" height="16" rx="8" fill="#ecdccb"/>
+  <rect x="120" y="374" width="280" height="16" rx="8" fill="#f3e6d8"/>
+  <rect x="120" y="440" width="210" height="56" rx="28" fill="#e8b98a"/>
+  <text x="600" y="638" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#b98a5e">Glow Skincare</text>
+  <text x="600" y="682" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="20" fill="#cdae8d">Beauty storefront · replace with screenshot</text>
+</svg>

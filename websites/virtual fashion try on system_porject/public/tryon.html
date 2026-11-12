@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Try-On Dashboard - FashionAI</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header id="header">
+        <nav class="nav-container glass-panel">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-shirt"></i> FASHION<span>AI</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="tryon.html" class="active">Try-On Dashboard</a></li>
+                <li><a href="history.html">My Try-Ons</a></li>
+            </ul>
+            <div class="nav-actions" id="nav-auth-actions">
+                <a href="login.html" class="btn btn-secondary">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Floating Alert Notifications -->
+    <div id="toast-notification" class="floating-alert glass-panel form-alert-success">
+        <i class="fa-solid fa-circle-check"></i> <span id="toast-message">Try-on session saved successfully!</span>
+    </div>
+
+    <!-- Main Try-On Workspace -->
+    <main class="tryon-container">
+        
+        <!-- Left Sidebar: Upload & Models -->
+        <section class="tryon-sidebar glass-panel">
+            <h3 class="sidebar-title"><i class="fa-solid fa-user-plus"></i> Choose Model</h3>
+            
+            <div class="model-list">
+                <div class="model-option selected" data-model="images/models/model1.svg" onclick="selectPreloadedModel(this, '/images/models/model1.svg')">
+                    <img src="/images/models/model1.svg" alt="Model 1">
+                </div>
+                <div class="model-option" data-model="images/models/model2.svg" onclick="selectPreloadedModel(this, '/images/models/model2.svg')">
+                    <img src="/images/models/model2.svg" alt="Model 2">
+                </div>
+                <div class="model-option" data-model="images/models/model3.svg" onclick="selectPreloadedModel(this, '/images/models/model3.svg')">
+                    <img src="/images/models/model3.svg" alt="Model 3">
+                </div>
+            </div>
+
+            <p style="text-align: center; color: var(--text-muted); font-size: 13px;">— OR —</p>
+
+            <div class="upload-box" onclick="document.getElementById('file-input').click()">
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+                <h4>Upload Your Photo</h4>
+                <p>JPG or PNG (Clear, full-body portrait)</p>
+                <input type="file" id="file-input" accept="image/*">
+            </div>
+            
+            <div style="border-top: 1px solid var(--glass-border); padding-top: 16px;">
+                <h4 style="font-size: 14px; margin-bottom: 8px;">Tips for best results:</h4>
+                <ul style="font-size: 12px; color: var(--text-muted); padding-left: 16px; display: flex; flex-direction: column; gap: 6px;">
+                    <li>Wear fitted clothing in your photo.</li>
+                    <li>Stand straight with hands by your side.</li>
+                    <li>Use good front-facing lighting.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Center: Interactive Canvas Arena -->
+        <section class="tryon-canvas-container">
+            <div class="canvas-header glass-panel" style="padding: 12px 24px;">
+                <span style="font-weight: 600;"><i class="fa-solid fa-crop-simple"></i> Fitting Room Canvas</span>
+                <span id="canvas-status-tag" style="font-size: 13px; color: var(--primary); font-weight: 600;">Active Model: Female 1</span>
+            </div>
+
+            <div class="canvas-panel-body glass-panel">
+                <!-- AI Processing Overlay -->
+                <div class="processing-overlay" id="ai-overlay">
+                    <div class="scanning-bar"></div>
+                    <div class="spinner"></div>
+                    <h3 style="font-family: var(--font-heading); letter-spacing: 1px;">AI Garment Warp...</h3>
+                    <p style="color: var(--text-muted); font-size: 14px;">Fitting cloth textures to body outlines...</p>
+                </div>
+
+                <canvas id="tryon-canvas" width="400" height="500"></canvas>
+            </div>
+
+            <!-- Canvas Controls -->
+            <div class="canvas-controls">
+                <button class="control-btn" title="Move Up" onclick="transformGarment('move', 0, -10)"><i class="fa-solid fa-arrow-up"></i></button>
+                <button class="control-btn" title="Move Down" onclick="transformGarment('move', 0, 10)"><i class="fa-solid fa-arrow-down"></i></button>
+                <button class="control-btn" title="Move Left" onclick="transformGarment('move', -10, 0)"><i class="fa-solid fa-arrow-left"></i></button>
+                <button class="control-btn" title="Move Right" onclick="transformGarment('move', 10, 0)"><i class="fa-solid fa-arrow-right"></i></button>
+                <button class="control-btn" title="Scale Up" onclick="transformGarment('scale', 1.05)"><i class="fa-solid fa-magnifying-glass-plus"></i></button>
+                <button class="control-btn" title="Scale Down" onclick="transformGarment('scale', 0.95)"><i class="fa-solid fa-magnifying-glass-minus"></i></button>
+                <button class="control-btn" title="Rotate Left" onclick="transformGarment('rotate', -5)"><i class="fa-solid fa-arrow-rotate-left"></i></button>
+                <button class="control-btn" title="Rotate Right" onclick="transformGarment('rotate', 5)"><i class="fa-solid fa-arrow-rotate-right"></i></button>
+                <button class="control-btn" title="Reset Fit" onclick="resetGarmentPosition()"><i class="fa-solid fa-rotate"></i></button>
+            </div>
+
+            <div class="hero-btns" style="justify-content: center; gap: 16px;">
+                <button id="run-ai-btn" class="btn btn-primary" onclick="simulateAIFit()">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i> Generate AI Try-On
+                </button>
+                <button class="btn btn-secondary" onclick="downloadResult()">
+                    <i class="fa-solid fa-download"></i> Save Image
+                </button>
+                <button id="save-history-btn" class="btn btn-secondary" onclick="saveSessionToDb()">
+                    <i class="fa-solid fa-floppy-disk"></i> Log Session
+                </button>
+                <a href="history.html" class="btn btn-secondary">
+                    <i class="fa-solid fa-clock-rotate-left"></i> My Try-Ons
+                </a>
+            </div>
+        </section>
+
+        <!-- Right Sidebar: Product Selection -->
+        <section class="products-sidebar glass-panel">
+            <h3 class="sidebar-title"><i class="fa-solid fa-tags"></i> Select Clothes</h3>
+            
+            <div class="products-list" id="products-list-container">
+                <!-- Dynamically loaded products -->
+                <div class="garment-card" onclick="selectGarment(this, 'Classic Denim Jacket', 'Jacket', 'https://i.ibb.co/68037k4/denim-jacket-front.png')">
+                    <div class="garment-thumb">
+                        <img src="https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=100&q=80" alt="Jacket">
+                    </div>
+                    <div class="garment-info">
+                        <span class="garment-name">Denim Jacket</span>
+                        <span class="garment-price">$49.99</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <a href="#" class="logo">
+                    <i class="fa-solid fa-shirt"></i> FASHION<span>AI</span>
+                </a>
+                <p>The ultimate virtual fitting room powered by intelligent design, providing an immersive try-on experience from the comfort of your home.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="tryon.html">Try-On Room</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal & Security</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Security Standards</a></li>
+                    <li><a href="#">Database Support</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 FashionAI System. All Rights Reserved.</p>
+            <p>Powered by Node.js &amp; SQLite</p>
+        </div>
+    </footer>
+
+    <script src="js/auth.js"></script>
+    <script src="js/tryon.js"></script>
+    <script>
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>

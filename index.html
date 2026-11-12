@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="The Digital Craft — a feminine creative studio turning ideas into beautiful digital experiences through graphic design and web development." />
+  <title>The Digital Craft · Creative Studio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Jost:wght@300;400;500;600&family=Parisienne&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/png" href="assets/brand/digital-craft-logo-128.png" />
+</head>
+<body class="intro-active">
+
+  <!-- ============ AMBIENT BACKGROUND ============ -->
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+    <span class="orb orb-4"></span>
+    <span class="floaty floaty-1">&#10022;</span>
+    <span class="floaty floaty-2">&#10022;</span>
+    <span class="floaty floaty-3">&#10022;</span>
+    <span class="floaty floaty-4">&#10022;</span>
+    <span class="floaty floaty-5">&#10022;</span>
+  </div>
+
+  <!-- ============ INTRO / START SCREEN ============ -->
+  <div class="intro" id="intro">
+    <div class="intro-bloom intro-bloom-a" aria-hidden="true"></div>
+    <div class="intro-bloom intro-bloom-b" aria-hidden="true"></div>
+    <div class="intro-bloom intro-bloom-c" aria-hidden="true"></div>
+
+    <svg class="intro-floral intro-floral-tl" viewBox="0 0 240 240" fill="none" aria-hidden="true">
+      <path d="M18 222C58 178 84 120 96 40" stroke="#B9A5E8" stroke-width="1.6" stroke-linecap="round" opacity=".55"/>
+      <path d="M54 158c-20-6-30-24-26-40 18-2 38 12 40 34" stroke="#E77FA5" stroke-width="1.5" opacity=".55"/>
+      <path d="M78 104c-4-22 8-40 24-46 8 16 4 38-14 50" stroke="#F4A7C1" stroke-width="1.5" opacity=".6"/>
+      <g stroke="#B9A5E8" stroke-width="1.4" opacity=".65">
+        <ellipse cx="120" cy="46" rx="10" ry="22"/>
+        <ellipse cx="120" cy="46" rx="10" ry="22" transform="rotate(60 120 46)"/>
+        <ellipse cx="120" cy="46" rx="10" ry="22" transform="rotate(120 120 46)"/>
+        <ellipse cx="120" cy="46" rx="10" ry="22" transform="rotate(180 120 46)"/>
+        <ellipse cx="120" cy="46" rx="10" ry="22" transform="rotate(240 120 46)"/>
+        <ellipse cx="120" cy="46" rx="10" ry="22" transform="rotate(300 120 46)"/>
+      </g>
+      <circle cx="120" cy="46" r="6" fill="#F4A7C1"/>
+      <path d="M186 86l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="#FFB895" opacity=".8"/>
+    </svg>
+
+    <svg class="intro-floral intro-floral-br" viewBox="0 0 260 260" fill="none" aria-hidden="true">
+      <path d="M242 12C214 66 192 120 186 200" stroke="#E77FA5" stroke-width="1.6" stroke-linecap="round" opacity=".5"/>
+      <path d="M212 92c22 4 34 22 32 40-20 2-38-12-42-34" stroke="#B9A5E8" stroke-width="1.5" opacity=".6"/>
+      <path d="M190 156c22 8 30 26 26 42-20 0-36-16-36-38" stroke="#FFB895" stroke-width="1.5" opacity=".7"/>
+      <g stroke="#E77FA5" stroke-width="1.4" opacity=".6">
+        <ellipse cx="120" cy="216" rx="9" ry="20"/>
+        <ellipse cx="120" cy="216" rx="9" ry="20" transform="rotate(60 120 216)"/>
+        <ellipse cx="120" cy="216" rx="9" ry="20" transform="rotate(120 120 216)"/>
+        <ellipse cx="120" cy="216" rx="9" ry="20" transform="rotate(180 120 216)"/>
+        <ellipse cx="120" cy="216" rx="9" ry="20" transform="rotate(240 120 216)"/>
+        <ellipse cx="120" cy="216" rx="9" ry="20" transform="rotate(300 120 216)"/>
+      </g>
+      <circle cx="120" cy="216" r="5" fill="#B9A5E8"/>
+    </svg>
+
+    <div class="intro-inner">
+      <div class="intro-logo">
+        <img src="assets/brand/digital-craft-logo.png" width="512" height="512" alt="The Digital Craft logo" />
+      </div>
+
+      <p class="intro-wordmark">THE DIGITAL <em>CRAFT</em></p>
+
+      <button class="enter-btn" id="enterPortfolio" type="button">
+        <span>ENTER PORTFOLIO</span>
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 12h15M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ============ SITE ============ -->
+  <div class="site-shell" id="siteShell" aria-hidden="true">
+
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a href="#home" class="brand" aria-label="The Digital Craft home">
+          <img src="assets/brand/digital-craft-logo-128.png" width="128" height="128" alt="" class="brand-mark" />
+          <span class="brand-text">The Digital <em>Craft</em></span>
+        </a>
+
+        <nav class="nav" id="primaryNav" aria-label="Primary">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#web-development" class="nav-link">Web Development</a>
+          <a href="#graphic-design" class="nav-link">Graphic Design</a>
+          <a href="#contact" class="nav-link nav-cta">Let's Connect</a>
+        </nav>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+
+      <!-- ============ HERO ============ -->
+      <section class="hero" id="home">
+        <div class="hero-blob hero-blob-1" aria-hidden="true"></div>
+        <div class="hero-blob hero-blob-2" aria-hidden="true"></div>
+
+        <div class="container hero-inner">
+          <div class="hero-copy reveal">
+            <p class="eyebrow"><span class="eyebrow-star">&#10022;</span> Creative Studio · Design &amp; Development</p>
+            <h1 class="hero-title">Where Creativity Meets <em>Technology</em></h1>
+            <p class="hero-text">
+              Designing beautiful visuals and developing creative digital experiences.
+            </p>
+            <div class="hero-actions">
+              <a href="#web-development" class="btn btn-primary">
+                Explore Projects
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-ghost">Let's Connect</a>
+            </div>
+            <ul class="hero-badges" aria-label="Creative services">
+              <li>Graphic Design</li>
+              <li>Web Development</li>
+              <li>UI / UX</li>
+            </ul>
+          </div>
+
+          <div class="hero-art reveal" aria-hidden="true">
+            <div class="art-blob"></div>
+            <div class="art-ring art-ring-1"></div>
+            <div class="art-ring art-ring-2"></div>
+
+            <svg class="art-svg" viewBox="0 0 560 600" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="petalPink" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#FBD3E1" />
+                  <stop offset="1" stop-color="#F4A7C1" />
+                </linearGradient>
+                <linearGradient id="petalLav" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#DED3FB" />
+                  <stop offset="1" stop-color="#B9A5E8" />
+                </linearGradient>
+                <linearGradient id="petalPeach" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#FFE0CD" />
+                  <stop offset="1" stop-color="#FFB895" />
+                </linearGradient>
+                <linearGradient id="leafGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#D8EFD9" />
+                  <stop offset="1" stop-color="#AFD8BD" />
+                </linearGradient>
+                <linearGradient id="ribbonGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#E77FA5" />
+                  <stop offset="1" stop-color="#B9A5E8" />
+                </linearGradient>
+                <radialGradient id="centerGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0" stop-color="#FFF7E9" />
+                  <stop offset="1" stop-color="#FFD9A8" />
+                </radialGradient>
+              </defs>
+
+              <path d="M118 468c-44-104-16-244 84-310 104-68 236-36 264 92 26 122-38 244-136 286-70 30-170 8-212-68z" fill="#FFF0F5" />
+              <path d="M118 468c-44-104-16-244 84-310 104-68 236-36 264 92" fill="none" stroke="#F4A7C1" stroke-width="1.4" stroke-dasharray="2 9" opacity=".7" />
+
+              <path d="M118 452c74 46 144 58 230 26" stroke="url(#ribbonGrad)" stroke-width="16" fill="none" stroke-linecap="round" opacity=".85" />
+              <path d="M352 478c-28 26-28 56-8 74 22-8 36-34 30-62" fill="url(#ribbonGrad)" opacity=".8" />
+              <path d="M118 452c-26 16-42 40-40 64 22 4 50-12 62-40" fill="url(#ribbonGrad)" opacity=".65" />
+
+              <g fill="url(#leafGrad)">
+                <ellipse cx="160" cy="390" rx="18" ry="48" transform="rotate(-36 160 390)" />
+                <ellipse cx="200" cy="438" rx="15" ry="42" transform="rotate(-14 200 438)" />
+                <ellipse cx="402" cy="390" rx="18" ry="48" transform="rotate(32 402 390)" />
+                <ellipse cx="360" cy="446" rx="15" ry="40" transform="rotate(14 360 446)" />
+                <ellipse cx="142" cy="300" rx="14" ry="36" transform="rotate(-58 142 300)" />
+              </g>
+
+              <g transform="translate(268 246)">
+                <g fill="url(#petalLav)" stroke="#A98FDD" stroke-width="1">
+                  <ellipse cx="0" cy="-58" rx="28" ry="48" transform="rotate(0)" />
+                  <ellipse cx="0" cy="-58" rx="28" ry="48" transform="rotate(60)" />
+                  <ellipse cx="0" cy="-58" rx="28" ry="48" transform="rotate(120)" />
+                  <ellipse cx="0" cy="-58" rx="28" ry="48" transform="rotate(180)" />
+                  <ellipse cx="0" cy="-58" rx="28" ry="48" transform="rotate(240)" />
+                  <ellipse cx="0" cy="-58" rx="28" ry="48" transform="rotate(300)" />
+                </g>
+                <circle r="26" fill="url(#centerGlow)" />
+                <circle r="13" fill="#E9B8CC" opacity=".7" />
+              </g>
+
+              <g transform="translate(158 254) rotate(-12)">
+                <g fill="url(#petalPink)" stroke="#E77FA5" stroke-width="1">
+                  <ellipse cx="0" cy="-40" rx="20" ry="34" />
+                  <ellipse cx="0" cy="-40" rx="20" ry="34" transform="rotate(72)" />
+                  <ellipse cx="0" cy="-40" rx="20" ry="34" transform="rotate(144)" />
+                  <ellipse cx="0" cy="-40" rx="20" ry="34" transform="rotate(216)" />
+                  <ellipse cx="0" cy="-40" rx="20" ry="34" transform="rotate(288)" />
+                </g>
+                <circle r="18" fill="url(#centerGlow)" />
+              </g>
+
+              <g transform="translate(382 292) rotate(14)">
+                <g fill="url(#petalPeach)" stroke="#F2A176" stroke-width="1">
+                  <ellipse cx="0" cy="-42" rx="21" ry="36" />
+                  <ellipse cx="0" cy="-42" rx="21" ry="36" transform="rotate(72)" />
+                  <ellipse cx="0" cy="-42" rx="21" ry="36" transform="rotate(144)" />
+                  <ellipse cx="0" cy="-42" rx="21" ry="36" transform="rotate(216)" />
+                  <ellipse cx="0" cy="-42" rx="21" ry="36" transform="rotate(288)" />
+                </g>
+                <circle r="19" fill="url(#centerGlow)" />
+              </g>
+
+              <g transform="translate(206 170)">
+                <g fill="url(#petalPink)" stroke="#E77FA5" stroke-width="1">
+                  <ellipse cx="0" cy="-30" rx="15" ry="26" />
+                  <ellipse cx="0" cy="-30" rx="15" ry="26" transform="rotate(72)" />
+                  <ellipse cx="0" cy="-30" rx="15" ry="26" transform="rotate(144)" />
+                  <ellipse cx="0" cy="-30" rx="15" ry="26" transform="rotate(216)" />
+                  <ellipse cx="0" cy="-30" rx="15" ry="26" transform="rotate(288)" />
+                </g>
+                <circle r="13" fill="#FFF4E8" />
+              </g>
+
+              <g transform="translate(356 166) rotate(16)">
+                <g fill="url(#petalLav)" stroke="#A98FDD" stroke-width="1">
+                  <ellipse cx="0" cy="-26" rx="13" ry="22" />
+                  <ellipse cx="0" cy="-26" rx="13" ry="22" transform="rotate(72)" />
+                  <ellipse cx="0" cy="-26" rx="13" ry="22" transform="rotate(144)" />
+                  <ellipse cx="0" cy="-26" rx="13" ry="22" transform="rotate(216)" />
+                  <ellipse cx="0" cy="-26" rx="13" ry="22" transform="rotate(288)" />
+                </g>
+                <circle r="11" fill="#FFF4E8" />
+              </g>
+
+              <g fill="#E77FA5" opacity=".8">
+                <path d="M430 140l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" />
+                <path d="M120 160l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" opacity=".7" />
+              </g>
+              <g fill="#B9A5E8">
+                <circle cx="452" cy="238" r="6" />
+                <circle cx="102" cy="376" r="5" />
+                <circle cx="438" cy="420" r="4" />
+                <circle cx="300" cy="90" r="4" />
+              </g>
+              <path d="M440 320l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#FFB895" opacity=".85" />
+            </svg>
+
+            <div class="art-chip art-chip-1">Beautifully Designed</div>
+            <div class="art-chip art-chip-2">Thoughtfully Coded</div>
+          </div>
+        </div>
+
+        <a href="#services" class="scroll-cue" aria-label="Scroll to services">
+          <span></span>
+          <em>scroll to explore</em>
+        </a>
+      </section>
+
+      <!-- ============ SERVICES ============ -->
+      <section class="section services" id="services">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">What I Do</p>
+            <h2 class="section-title">About My <em>Services</em></h2>
+            <p class="section-sub">Two creative disciplines, one refined approach — thoughtful design and clean code.</p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card service-card-pink reveal">
+              <span class="service-number">01</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <circle cx="19" cy="20" r="11" stroke="currentColor" stroke-width="2" />
+                  <circle cx="29" cy="28" r="11" stroke="currentColor" stroke-width="2" />
+                  <path d="M34 8l1.8 5.2L41 15l-5.2 1.8L34 22l-1.8-5.2L27 15l5.2-1.8z" fill="currentColor" opacity=".55" />
+                </svg>
+              </div>
+              <h3>Graphic Design</h3>
+              <p>Creative visuals, branding, social media designs and UI/UX.</p>
+              <ul class="service-tags">
+                <li>Logos</li>
+                <li>Branding</li>
+                <li>Social Media</li>
+                <li>UI/UX</li>
+              </ul>
+              <a href="#graphic-design" class="link-arrow">Explore design work <span>&rarr;</span></a>
+            </article>
+
+            <article class="service-card service-card-lav reveal">
+              <span class="service-number">02</span>
+              <div class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none">
+                  <rect x="6" y="9" width="36" height="27" rx="4" stroke="currentColor" stroke-width="2" />
+                  <path d="M6 17h36" stroke="currentColor" stroke-width="2" />
+                  <circle cx="12" cy="13" r="1.5" fill="currentColor" />
+                  <circle cx="17" cy="13" r="1.5" fill="currentColor" />
+                  <path d="M19 30l4-8 6 5 4-3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Web Development</h3>
+              <p>Modern, responsive and beautiful websites.</p>
+              <ul class="service-tags">
+                <li>Responsive</li>
+                <li>Modern</li>
+                <li>Fast</li>
+              </ul>
+              <a href="#web-development" class="link-arrow">Explore websites <span>&rarr;</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ WEB DEVELOPMENT ============ -->
+      <section class="section web" id="web-development">
+        <div class="web-flower web-flower-a" aria-hidden="true"></div>
+        <div class="web-flower web-flower-b" aria-hidden="true"></div>
+
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Portfolio · Websites</p>
+            <h2 class="section-title">Web <em>Development</em></h2>
+            <p class="section-sub">A collection of real websites I've designed and built — responsive, elegant and made to be experienced.</p>
+          </div>
+
+          <div class="web-grid">
+
+            <article class="web-card reveal">
+              <div class="browser">
+                <div class="browser-bar">
+                  <span></span><span></span><span></span>
+                  <em>blooming-petals · live project</em>
+                </div>
+                <div class="browser-screen">
+                  <img src="assets/web-design/blooming-petals.jpg" alt="Blooming Petals floral boutique website screenshot" />
+                </div>
+              </div>
+              <div class="web-body">
+                <span class="tag">Web Design · Front-End</span>
+                <h3>Blooming Petals</h3>
+                <p>A romantic floral boutique website with curated collections, a product shop and a seamless booking experience.</p>
+                <div class="web-foot">
+                  <a href="websites/eProject_2506a_blooming-petals/index.html" target="_blank" rel="noopener" class="btn btn-small btn-primary">
+                    View Website
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M14 5h5v5M19 5l-7 7M11 5H6a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </a>
+                  <span class="web-note">HTML · CSS · JavaScript</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="web-card reveal">
+              <div class="browser">
+                <div class="browser-bar">
+                  <span></span><span></span><span></span>
+                  <em>restoran · live project</em>
+                </div>
+                <div class="browser-screen">
+                  <img src="assets/web-design/restoran-live.jpg" alt="Restoran restaurant website screenshot" />
+                </div>
+              </div>
+              <div class="web-body">
+                <span class="tag">Web Design · Responsive</span>
+                <h3>Restoran</h3>
+                <p>A warm, appetite-driven restaurant website with menus, table reservations and an inviting visual identity.</p>
+                <div class="web-foot">
+                  <a href="websites/Restoran/index.html" target="_blank" rel="noopener" class="btn btn-small btn-primary">
+                    View Website
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M14 5h5v5M19 5l-7 7M11 5H6a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </a>
+                  <span class="web-note">HTML · CSS · Bootstrap</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="web-card reveal">
+              <div class="browser">
+                <div class="browser-bar">
+                  <span></span><span></span><span></span>
+                  <em>boutique-ecommerce · live project</em>
+                </div>
+                <div class="browser-screen">
+                  <img src="assets/web-design/boutique-ecommerce.jpg" alt="Boutique e-commerce website screenshot" />
+                </div>
+              </div>
+              <div class="web-body">
+                <span class="tag">E-Commerce · Angular</span>
+                <h3>Boutique E-Commerce</h3>
+                <p>A modern e-commerce storefront with product categories, a polished cart flow and a smooth shopping experience.</p>
+                <div class="web-foot">
+                  <a href="websites/live/boutique-ecommerce/index.html" target="_blank" rel="noopener" class="btn btn-small btn-primary">
+                    View Website
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M14 5h5v5M19 5l-7 7M11 5H6a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </a>
+                  <span class="web-note">Angular · TypeScript · CSS</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="web-card reveal">
+              <div class="browser">
+                <div class="browser-bar">
+                  <span></span><span></span><span></span>
+                  <em>fashionai · live project</em>
+                </div>
+                <div class="browser-screen">
+                  <img src="assets/web-design/virtual-fashion.jpg" alt="FashionAI virtual fashion try-on website screenshot" />
+                </div>
+              </div>
+              <div class="web-body">
+                <span class="tag">Full-Stack · Creative Web App</span>
+                <h3>FashionAI Virtual Try-On</h3>
+                <p>An interactive fashion try-on experience where users can preview outfits in a clean, modern interface.</p>
+                <div class="web-foot">
+                  <a href="websites/virtual%20fashion%20try%20on%20system_porject/public/index.html" target="_blank" rel="noopener" class="btn btn-small btn-primary">
+                    View Website
+                    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M14 5h5v5M19 5l-7 7M11 5H6a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </a>
+                  <span class="web-note">Node.js · Express · JavaScript</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+          <div class="section-cta reveal">
+            <a href="projects.html" class="btn btn-outline">See All Projects <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ GRAPHIC DESIGN ============ -->
+      <section class="section graphic" id="graphic-design">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Portfolio · Visuals</p>
+            <h2 class="section-title">A Little Creativity,<br /> A Lot of <em>Design</em></h2>
+            <p class="section-sub">Logos, posters, branding, social media and UI/UX — a soft, aesthetic collection of my creative work.</p>
+          </div>
+
+          <div class="g-filter reveal" id="galleryFilters" role="group" aria-label="Filter designs">
+            <button type="button" class="g-chip active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="g-chip" data-filter="branding" aria-pressed="false">Branding</button>
+            <button type="button" class="g-chip" data-filter="social" aria-pressed="false">Social Media</button>
+            <button type="button" class="g-chip" data-filter="posters" aria-pressed="false">Posters</button>
+            <button type="button" class="g-chip" data-filter="uiux" aria-pressed="false">UI / UX</button>
+          </div>
+
+          <div class="masonry" id="masonry">
+            <figure class="g-item g-item-lg reveal" data-category="uiux" data-full="assets/graphic-design/ui-collage.png">
+              <img src="assets/graphic-design/ui-collage.png" alt="Bestora UI design collage" />
+              <figcaption><span>UI / UX</span><h4>Bestora Interface Collage</h4></figcaption>
+            </figure>
+
+            <figure class="g-item reveal" data-category="social" data-full="assets/graphic-design/birthday-cards.png">
+              <img src="assets/graphic-design/birthday-cards.png" alt="Birthday card designs" />
+              <figcaption><span>Social Media</span><h4>Birthday Card Set</h4></figcaption>
+            </figure>
+
+            <figure class="g-item reveal" data-category="social" data-full="assets/graphic-design/canva-design.jpg">
+              <img src="assets/graphic-design/canva-design.jpg" alt="Canva social media design" />
+              <figcaption><span>Social Media</span><h4>Canva Visual Design</h4></figcaption>
+            </figure>
+
+            <figure class="g-item reveal" data-category="posters" data-full="assets/graphic-design/birthday-party.jpg">
+              <img src="assets/graphic-design/birthday-party.jpg" alt="Birthday party poster design" />
+              <figcaption><span>Poster</span><h4>Birthday Party Poster</h4></figcaption>
+            </figure>
+
+            <figure class="g-item reveal" data-category="uiux" data-full="assets/graphic-design/login-page.png">
+              <img src="assets/graphic-design/login-page.png" alt="Glowify login page UI design" />
+              <figcaption><span>UI / UX</span><h4>Glowify Login Concept</h4></figcaption>
+            </figure>
+
+            <figure class="g-item reveal" data-category="branding" data-full="assets/graphic-design/poster-1.jpg">
+              <img src="assets/graphic-design/poster-1.jpg" alt="Creative branding design" />
+              <figcaption><span>Branding</span><h4>Creative Brand Visual</h4></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="section contact" id="contact">
+        <div class="container">
+          <div class="contact-panel reveal">
+            <div class="contact-copy">
+              <p class="eyebrow">Get In Touch</p>
+              <h2 class="section-title">Have an Idea?<br /> Let's Make It <em>Beautiful!</em></h2>
+              <p class="section-sub">A new brand, a fresh website, or a little creative spark — I'd love to hear about it.</p>
+
+              <div class="contact-actions">
+                <a href="https://www.instagram.com/thedigitalcraft/" target="_blank" rel="noopener" class="btn btn-instagram">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                    <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                    <circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/>
+                  </svg>
+                  Instagram
+                </a>
+                <a href="mailto:pervaiztooba3@gmail.com" class="btn btn-ghost">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                    <path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                  </svg>
+                  Email Me
+                </a>
+                <a href="tel:+923232544843" class="btn btn-ghost">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 3h3l1.5 5-2 1.5a14 14 0 0 0 5 5l1.5-2 5 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 5 5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                  </svg>
+                  Call Me
+                </a>
+              </div>
+
+              <p class="contact-mini">
+                <a href="mailto:pervaiztooba3@gmail.com">pervaiztooba3@gmail.com</a><br />
+                <a href="tel:+923232544843">0323 2544843</a>
+              </p>
+            </div>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Tell me about your idea..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+              <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-glow" aria-hidden="true"></div>
+      <div class="container footer-inner">
+        <a href="#home" class="brand brand-footer">
+          <img src="assets/brand/digital-craft-logo-128.png" width="128" height="128" alt="" class="brand-mark" aria-hidden="true" />
+          <span class="brand-text">The Digital <em>Craft</em></span>
+        </a>
+        <p class="footer-tag">Where creativity meets technology.</p>
+        <div class="footer-links">
+          <a href="#services">Services</a>
+          <a href="#web-development">Web Development</a>
+          <a href="#graphic-design">Graphic Design</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <p class="footer-copy">&copy; <span id="year"></span> The Digital Craft. Designed &amp; developed with love.</p>
+      </div>
+    </footer>
+
+    <button class="to-top" id="toTop" aria-label="Back to top">&uarr;</button>
+  </div>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Design preview">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous design">&#8249;</button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" alt="" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next design">&#8250;</button>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

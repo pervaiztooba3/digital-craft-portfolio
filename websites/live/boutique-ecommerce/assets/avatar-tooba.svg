@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Tooba profile avatar">
+  <defs>
+    <clipPath id="toobaCircle">
+      <circle cx="120" cy="120" r="120" />
+    </clipPath>
+    <linearGradient id="toobaBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EEF2FF" />
+      <stop offset="0.55" stop-color="#F5EDFF" />
+      <stop offset="1" stop-color="#FCE7F3" />
+    </linearGradient>
+    <linearGradient id="toobaHair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7C4A2D" />
+      <stop offset="0.5" stop-color="#5E3520" />
+      <stop offset="1" stop-color="#432515" />
+    </linearGradient>
+    <linearGradient id="toobaCloth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8B5CF6" />
+      <stop offset="1" stop-color="#5B5BD6" />
+    </linearGradient>
+    <radialGradient id="toobaCheek" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FB7185" stop-opacity="0.55" />
+      <stop offset="1" stop-color="#FB7185" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <g clip-path="url(#toobaCircle)">
+    <rect width="240" height="240" fill="url(#toobaBg)" />
+
+    <!-- soft decorative glows -->
+    <circle cx="58" cy="58" r="42" fill="#C7D2FE" opacity="0.45" />
+    <circle cx="192" cy="70" r="34" fill="#FBCFE8" opacity="0.5" />
+
+    <!-- back hair -->
+    <path d="M50 122 C50 60 78 36 120 36 C162 36 190 60 190 122 L190 202 C190 220 178 230 168 230 L72 230 C62 230 50 220 50 202 Z" fill="url(#toobaHair)" />
+
+    <!-- neck -->
+    <path d="M103 148 h34 v30 c0 11 -34 11 -34 0 z" fill="#EFC3A0" />
+
+    <!-- shoulders / blazer -->
+    <path d="M34 240 C34 195 62 176 90 170 L120 200 L150 170 C178 176 206 195 206 240 Z" fill="url(#toobaCloth)" />
+
+    <!-- shirt / collar -->
+    <path d="M90 170 L120 200 L108 211 L78 181 Z" fill="#FFFFFF" opacity="0.92" />
+    <path d="M150 170 L120 200 L132 211 L162 181 Z" fill="#FFFFFF" opacity="0.92" />
+
+    <!-- ears -->
+    <ellipse cx="76" cy="128" rx="8" ry="12" fill="#FBD8BF" />
+    <ellipse cx="164" cy="128" rx="8" ry="12" fill="#FBD8BF" />
+
+    <!-- earrings -->
+    <circle cx="76" cy="142" r="3.2" fill="#F59E0B" />
+    <circle cx="164" cy="142" r="3.2" fill="#F59E0B" />
+
+    <!-- face -->
+    <path d="M76 116 C76 80 96 62 120 62 C144 62 164 80 164 116 C164 156 144 180 120 180 C96 180 76 156 76 116 Z" fill="#FBD8BF" />
+
+    <!-- side hair strands framing the face -->
+    <path d="M74 114 C66 132 68 164 60 194 C76 180 78 150 80 126 Z" fill="url(#toobaHair)" />
+    <path d="M166 114 C174 132 172 164 180 194 C164 180 162 150 160 126 Z" fill="url(#toobaHair)" />
+
+    <!-- bangs / front hair -->
+    <path d="M70 116 C66 68 92 50 120 50 C148 50 174 68 170 116 C163 88 153 76 145 73 C137 90 118 96 100 90 C92 96 80 102 70 116 Z" fill="url(#toobaHair)" />
+    <path d="M92 60 C104 52 118 50 130 52 C118 58 106 62 98 70 Z" fill="#8A5638" opacity="0.65" />
+
+    <!-- eyebrows -->
+    <path d="M88 104 Q100 98 112 104" stroke="#4A2A19" stroke-width="3.5" stroke-linecap="round" fill="none" />
+    <path d="M128 104 Q140 98 152 104" stroke="#4A2A19" stroke-width="3.5" stroke-linecap="round" fill="none" />
+
+    <!-- eyes -->
+    <ellipse cx="100" cy="118" rx="8.5" ry="10.5" fill="#FFFFFF" />
+    <ellipse cx="140" cy="118" rx="8.5" ry="10.5" fill="#FFFFFF" />
+    <circle cx="100" cy="119" r="6.4" fill="#5E3520" />
+    <circle cx="140" cy="119" r="6.4" fill="#5E3520" />
+    <circle cx="100" cy="120" r="3" fill="#231206" />
+    <circle cx="140" cy="120" r="3" fill="#231206" />
+    <circle cx="97.5" cy="115.5" r="2.1" fill="#FFFFFF" />
+    <circle cx="137.5" cy="115.5" r="2.1" fill="#FFFFFF" />
+
+    <!-- eyelashes -->
+    <path d="M92 110 Q100 105 108 110" stroke="#3A2010" stroke-width="2" stroke-linecap="round" fill="none" />
+    <path d="M132 110 Q140 105 148 110" stroke="#3A2010" stroke-width="2" stroke-linecap="round" fill="none" />
+
+    <!-- nose -->
+    <path d="M118 134 Q121 139 124 134" stroke="#E2A784" stroke-width="2.4" stroke-linecap="round" fill="none" />
+
+    <!-- smile -->
+    <path d="M106 150 Q120 162 134 150" stroke="#C46A5E" stroke-width="3" stroke-linecap="round" fill="none" />
+
+    <!-- blush -->
+    <ellipse cx="92" cy="140" rx="11" ry="7" fill="url(#toobaCheek)" />
+    <ellipse cx="148" cy="140" rx="11" ry="7" fill="url(#toobaCheek)" />
+  </g>
+
+  <!-- ring accent -->
+  <circle cx="120" cy="120" r="117" fill="none" stroke="rgba(255,255,255,0.65)" stroke-width="3" />
+</svg>

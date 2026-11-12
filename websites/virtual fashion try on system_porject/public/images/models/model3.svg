@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a2438"/>
+      <stop offset="1" stop-color="#0b1020"/>
+    </linearGradient>
+    <radialGradient id="glow3" cx="50%" cy="30%" r="55%">
+      <stop offset="0" stop-color="#10b981" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg3)"/>
+  <ellipse cx="200" cy="185" rx="172" ry="205" fill="url(#glow3)"/>
+  <path d="M170 292 L160 468 Q159 482 172 482 L190 482 Q200 482 200 470 L201 332 L202 470 Q202 482 212 482 L230 482 Q243 482 242 468 L232 292 Z" fill="#a9714f"/>
+  <path d="M150 162 Q128 174 124 222 L118 300 Q116 315 129 317 Q142 319 144 304 L156 232 Z" fill="#a9714f"/>
+  <path d="M250 162 Q272 174 276 222 L282 300 Q284 315 271 317 Q258 319 256 304 L244 232 Z" fill="#a9714f"/>
+  <path d="M160 152 Q200 140 240 152 L248 202 Q250 242 238 298 L162 298 Q150 242 152 202 Z" fill="#b37754"/>
+  <path d="M156 208 Q200 198 244 208 L245 238 Q200 228 155 238 Z" fill="#3f2d4f"/>
+  <rect x="184" y="120" width="32" height="38" rx="12" fill="#b37754"/>
+  <ellipse cx="200" cy="88" rx="40" ry="47" fill="#b37754"/>
+  <path d="M156 82 Q152 34 196 30 Q244 28 246 84 Q244 54 216 50 Q180 46 166 78 Q160 88 156 82 Z" fill="#14100d"/>
+  <path d="M158 76 Q144 128 162 160 Q146 120 156 78 Z" fill="#14100d"/>
+  <path d="M242 76 Q256 128 238 160 Q254 120 244 78 Z" fill="#14100d"/>
+  <path d="M162 60 Q190 44 238 60 Q232 42 208 36 Q182 32 162 60 Z" fill="#14100d"/>
+  <circle cx="186" cy="90" r="3" fill="#2b1c14"/>
+  <circle cx="214" cy="90" r="3" fill="#2b1c14"/>
+  <path d="M190 108 Q200 115 210 108" stroke="#7d4b31" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M158 472 Q158 468 170 468 L190 468 Q200 468 200 476 L200 486 L158 486 Z" fill="#0f172a"/>
+  <path d="M202 472 Q202 468 214 468 L232 468 Q244 468 244 476 L244 486 L202 486 Z" fill="#0f172a"/>
+</svg>

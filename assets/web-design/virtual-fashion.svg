@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Virtual Fashion Try-On website mockup placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff0f6"/>
+      <stop offset="0.55" stop-color="#f7e9ff"/>
+      <stop offset="1" stop-color="#eaf0ff"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7cfe2"/>
+      <stop offset="1" stop-color="#d9c9ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="60" y="60" width="1080" height="680" rx="28" fill="#ffffff" opacity="0.93"/>
+  <rect x="60" y="60" width="1080" height="64" rx="28" fill="#fbeaf4"/>
+  <circle cx="104" cy="92" r="9" fill="#f7a8c4"/>
+  <circle cx="134" cy="92" r="9" fill="#c9a7ff"/>
+  <circle cx="164" cy="92" r="9" fill="#9dc6ff"/>
+  <rect x="200" y="80" width="520" height="24" rx="12" fill="#ffffff"/>
+  <rect x="120" y="180" width="420" height="480" rx="24" fill="url(#panel)"/>
+  <circle cx="330" cy="320" r="70" fill="#ffffff" opacity="0.8"/>
+  <rect x="230" y="420" width="200" height="180" rx="40" fill="#ffffff" opacity="0.6"/>
+  <rect x="600" y="200" width="480" height="120" rx="18" fill="#f7e6f1"/>
+  <rect x="600" y="350" width="480" height="120" rx="18" fill="#eee4ff"/>
+  <rect x="600" y="500" width="300" height="56" rx="28" fill="#c9a7ff"/>
+  <text x="600" y="720" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="42" fill="#a06cc0">Virtual Fashion Try-On</text>
+</svg>

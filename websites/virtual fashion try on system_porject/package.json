@@ -1,0 +1,26 @@
+{
+  "name": "fashionai-virtual-tryon",
+  "version": "1.0.0",
+  "description": "FashionAI - Virtual Fashion Try-On System built with Node.js, Express and SQLite.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "virtual-try-on",
+    "fashion",
+    "express",
+    "canvas",
+    "sqlite"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2"
+  }
+}

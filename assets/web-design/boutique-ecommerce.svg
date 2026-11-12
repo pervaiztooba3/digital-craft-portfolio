@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Boutique E-Commerce website mockup placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f0ff"/>
+      <stop offset="0.55" stop-color="#efe6ff"/>
+      <stop offset="1" stop-color="#fdeaf3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="60" y="60" width="1080" height="680" rx="28" fill="#ffffff" opacity="0.94"/>
+  <rect x="60" y="60" width="1080" height="64" rx="28" fill="#f1eaff"/>
+  <circle cx="104" cy="92" r="9" fill="#c9a7ff"/>
+  <circle cx="134" cy="92" r="9" fill="#f7a8c4"/>
+  <circle cx="164" cy="92" r="9" fill="#ffe1b8"/>
+  <rect x="200" y="80" width="520" height="24" rx="12" fill="#ffffff"/>
+  <rect x="120" y="190" width="240" height="240" rx="20" fill="#e9dcff"/>
+  <rect x="400" y="190" width="240" height="240" rx="20" fill="#f7d6e6"/>
+  <rect x="680" y="190" width="240" height="240" rx="20" fill="#e3e0ff"/>
+  <rect x="960" y="190" width="120" height="240" rx="20" fill="#fbe6ef"/>
+  <rect x="140" y="460" width="160" height="16" rx="8" fill="#d9c6ef"/>
+  <rect x="420" y="460" width="160" height="16" rx="8" fill="#e6bcd4"/>
+  <rect x="700" y="460" width="160" height="16" rx="8" fill="#c9c4ef"/>
+  <rect x="140" y="492" width="90" height="14" rx="7" fill="#ece1f6"/>
+  <rect x="420" y="492" width="90" height="14" rx="7" fill="#f2d9e6"/>
+  <rect x="700" y="492" width="90" height="14" rx="7" fill="#ddd9f6"/>
+  <rect x="120" y="560" width="240" height="56" rx="28" fill="#b79bff"/>
+  <text x="600" y="690" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#8f74c9">Boutique E-Commerce</text>
+</svg>

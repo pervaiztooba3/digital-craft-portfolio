@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Blooming Petals website mockup placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff1f5"/>
+      <stop offset="0.55" stop-color="#ffe4ec"/>
+      <stop offset="1" stop-color="#f3e8ff"/>
+    </linearGradient>
+    <linearGradient id="hero" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd9e4"/>
+      <stop offset="1" stop-color="#f7cfe0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="60" y="60" width="1080" height="680" rx="28" fill="#ffffff" opacity="0.92"/>
+  <rect x="60" y="60" width="1080" height="64" rx="28" fill="#fdeef3"/>
+  <circle cx="104" cy="92" r="9" fill="#f7a8c4"/>
+  <circle cx="134" cy="92" r="9" fill="#e9c8ff"/>
+  <circle cx="164" cy="92" r="9" fill="#ffe1b8"/>
+  <rect x="200" y="80" width="520" height="24" rx="12" fill="#ffffff"/>
+  <rect x="120" y="200" width="520" height="34" rx="17" fill="#f0a6c0"/>
+  <rect x="120" y="258" width="420" height="34" rx="17" fill="#f6c3d6"/>
+  <rect x="120" y="330" width="360" height="16" rx="8" fill="#e7d4e8"/>
+  <rect x="120" y="360" width="300" height="16" rx="8" fill="#efdcea"/>
+  <rect x="120" y="424" width="200" height="56" rx="28" fill="#f7a8c4"/>
+  <rect x="700" y="180" width="380" height="360" rx="24" fill="url(#hero)"/>
+  <circle cx="890" cy="330" r="96" fill="#ffffff" opacity="0.7"/>
+  <circle cx="890" cy="330" r="60" fill="#f7a8c4" opacity="0.8"/>
+  <text x="600" y="628" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#b06a88">Blooming Petals</text>
+  <text x="600" y="672" text-anchor="middle" font-family="Verdana, Arial, sans-serif" font-size="20" fill="#c79bb0">Floral boutique · replace with screenshot</text>
+</svg>
