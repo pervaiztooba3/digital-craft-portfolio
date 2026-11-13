@@ -42,12 +42,35 @@
   var toTop = document.getElementById("toTop");
   var yearEl = document.getElementById("year");
 
+  var samePageLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link[href^="#"]'));
+  var navSections = samePageLinks.map(function (link) {
+    return document.getElementById(link.getAttribute("href").slice(1));
+  });
+
   if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  function updateActiveNav() {
+    if (!samePageLinks.length) return;
+    var headerH = parseInt(getComputedStyle(document.documentElement).getPropertyValue("--header-h"), 10) || 82;
+    var marker = (window.scrollY || window.pageYOffset) + headerH + 40;
+    var activeIndex = -1;
+    navSections.forEach(function (section, i) {
+      if (!section) return;
+      if (section.getBoundingClientRect().top + window.scrollY <= marker) activeIndex = i;
+    });
+    samePageLinks.forEach(function (link, i) {
+      var active = i === activeIndex;
+      link.classList.toggle("active", active);
+      if (active) link.setAttribute("aria-current", "page");
+      else link.removeAttribute("aria-current");
+    });
+  }
 
   function onScroll() {
     var y = window.scrollY || window.pageYOffset;
     if (header) header.classList.toggle("scrolled", y > 24);
     if (toTop) toTop.classList.toggle("show", y > 520);
+    updateActiveNav();
   }
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
@@ -189,6 +212,60 @@
     if (e.key === "Escape") closeLightbox();
     if (e.key === "ArrowLeft") step(-1);
     if (e.key === "ArrowRight") step(1);
+  });
+
+  /* ---------------- Contact links (email / phone) ---------------- */
+  var contactStatus = document.getElementById("contactStatus");
+  var contactActionLinks = document.querySelectorAll('.contact-actions a[href^="mailto:"], .contact-actions a[href^="tel:"]');
+
+  function legacyCopy(text) {
+    var field = document.createElement("textarea");
+    field.value = text;
+    field.setAttribute("readonly", "");
+    field.style.position = "fixed";
+    field.style.opacity = "0";
+    document.body.appendChild(field);
+    field.select();
+    var copied = false;
+    try { copied = document.execCommand("copy"); } catch (err) { copied = false; }
+    document.body.removeChild(field);
+    return copied;
+  }
+
+  function copyContactValue(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).then(function () {
+        return true;
+      }).catch(function () {
+        return legacyCopy(text);
+      });
+    }
+    return Promise.resolve(legacyCopy(text));
+  }
+
+  contactActionLinks.forEach(function (link) {
+    link.addEventListener("click", function () {
+      var href = link.getAttribute("href") || "";
+      var isEmail = href.indexOf("mailto:") === 0;
+      var value = href.replace(/^mailto:|^tel:/, "");
+
+      if (contactStatus) {
+        contactStatus.textContent = isEmail
+          ? "Opening your email app for " + value + "..."
+          : "Opening your phone app for " + value + "...";
+      }
+
+      copyContactValue(value).then(function (copied) {
+        if (!contactStatus) return;
+        if (copied) {
+          contactStatus.textContent = (isEmail
+            ? "If your email app does not open, the address is copied: "
+            : "If your phone app does not open, the number is copied: ") + value;
+        } else {
+          contactStatus.textContent = (isEmail ? "Email me at " : "Call me at ") + value;
+        }
+      });
+    });
   });
 
   /* ---------------- Contact form ---------------- */
