@@ -1,0 +1,6 @@
+[submodule "e-commerce"]
+	path = websites/e-commerce
+	url = https://github.com/pervaiztooba3/E_Commerce.git
+[submodule "blooming-petals"]
+	path = websites/eProject_2506a_blooming-petals
+	url = https://github.com/pervaiztooba3/my-first-project.git
